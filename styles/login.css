@@ -33,7 +33,7 @@ body {
             rgba(0, 0, 0, 0.35),
             rgba(0, 0, 0, 0.35)
         ),
-        url("Shoes.jpg");
+        url("../assets/Shoes.jpg");
 
     background-size: 100% 100%;
     background-position: center;
