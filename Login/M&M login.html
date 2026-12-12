@@ -1,0 +1,166 @@
+<!DOCTYPE htmL>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="with=device-width, initial-scale1.0">
+   
+    <title>
+        M&C Login
+    </title>
+
+    <style>
+     body {
+        background-image:url(Shoes.jpg);
+        background-repeat: no-repeat;
+        height:20px;
+     }
+
+     .Everything {
+        flex: 1;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-left: 1200px;
+     }
+
+     h1 {
+        font-weight: bold;
+       font-size: 70px;
+       margin-top: 10px;
+       margin-bottom: -25px;
+     }
+
+     .welcome-text {
+        font-weight: bold;
+        font-size: 30px;
+        margin-bottom: -20px;
+     }
+
+     .login-text {
+        color: grey;
+        font-size: 20px;
+        margin-bottom: 30px;
+     }
+
+     .email-text {
+        margin-bottom: 5px;
+        font-weight: bold;
+     }
+
+     .password-text {
+        margin-bottom: 5px;
+        font-weight: bold;
+     }
+
+     .input-box {
+     width: 100%;
+        max-width: 420px;
+        height: 52px;
+        margin-bottom: 18px;
+      }
+
+  .input-box input {
+     width: 100%;
+    height: 100%;
+    padding: 0 15px;
+    font-size: 16px;
+    text-align: left;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    outline: none;
+    background: white;
+    }
+
+       .Remember-forgot {
+        margin-top: 20px;
+        font-size: 20px;
+        padding-left: 15px;
+      }
+
+      .Register-link {
+        margin-top: 20px;
+        font-size: 20px;
+        padding-left: 15px;
+      }
+
+      .Button {
+        color: white;
+        font-size: 30px;
+        font-weight: bold;
+         background-color: black;
+         height: 45px;
+         width: 500px;
+         border-radius: 5px;
+         border: none;
+         margin-left: 15px;
+         margin-top: 15px;
+         cursor: pointer;
+      }
+      
+      .Policy {
+        color: grey;
+        font-size: 20px;
+        margin-bottom: 30px;
+      }
+
+      .Bold {
+        color: black;
+      }
+
+
+      
+
+
+    </style>
+</head>
+
+<body>
+
+    <div class="Everything">
+        <form action="">
+            <h1>&#128095;M&C</h1>
+            <p class="welcome-text">
+                Welcome back
+            </p>
+             
+            <P class="login-text">
+               Please login to your account to continue
+            </P>
+
+                <P class="email-text">
+                Email &#9993;
+            </P>
+            
+          <div class="input-box">
+                <input type="text" 
+                placeholder="Example@gmail.com" required>
+            </div>
+                
+                <P class="password-text">
+                Password 🔒︎
+            </P>
+            <div class="input-box">
+                <input type="password" 
+                placeholder="123456" required>
+            </div>
+
+            <div class="Remember-forgot">
+                <label>
+                    <input type="checkbox">Remember me
+                </label>
+                <a href="#">Forgot password</a>
+            </div>
+        
+
+            <button type="submit" class="Button">Login</button>
+              
+            <div class="Register-link">
+                <p>Don't have an account?
+                    <a href="#">Sign up</a></p>
+
+                    <p class="Policy">
+                        By continuing you agree to our <b class="Bold">Terms & Privacy Policy</b>
+                    </p>
+        </form>
+        </div>
+    </body>
