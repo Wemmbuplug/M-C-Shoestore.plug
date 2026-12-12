@@ -1,0 +1,412 @@
+
+/* GENERAL RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* MAIN CONTAINER */
+.login-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+/* ==========================
+   LEFT BRAND PANEL
+========================== */
+
+.background-image-panel {
+    width: 50%;
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("Shoes.jpg");
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    color: white;
+    text-align: center;
+}
+
+
+/* ==========================
+   RIGHT FORM PANEL
+========================== */
+
+.form-panel {
+    width: 50%;
+    min-height: 100vh;
+
+    background-color: #f8f6f3;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 45px 6%;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 570px;
+}
+
+
+/* HEADING */
+
+.login-form h2 {
+    font-size: 48px;
+    color: #202638;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 52px;
+}
+
+
+/* INPUT GROUPS */
+
+.form-group {
+    margin-bottom: 35px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #171717;
+    font-weight: 500;
+}
+
+.input-box {
+    width: 100%;
+    height: 63px;
+
+    display: flex;
+    align-items: center;
+
+    border: 1px solid #c9c9c9;
+    border-radius: 18px;
+
+    padding: 0 18px;
+    background-color: transparent;
+
+    transition: border-color 0.2s;
+}
+
+.input-box:focus-within {
+    border-color: #202b45;
+}
+
+.input-icon {
+    font-size: 24px;
+    color: #555;
+    margin-right: 18px;
+}
+
+.input-box input {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-size: 20px;
+    color: #222;
+}
+
+.input-box input::placeholder {
+    color: #222;
+    opacity: 1;
+}
+
+
+/* PASSWORD VISIBILITY */
+
+.toggle-password {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    font-size: 25px;
+    color: #202638;
+    padding: 5px;
+}
+
+/* REMOVE BUILT-IN VISIBILITY BUTTON */
+
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+    display: none;
+}
+
+/* REMEMBER AND FORGOT */
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 42px;
+    margin-bottom: 48px;
+
+    font-size: 19px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.remember input {
+    width: 26px;
+    height: 26px;
+    accent-color: #202b45;
+    cursor: pointer;
+}
+
+.remember-forgot a {
+    color: #202638;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* LOGIN BUTTON */
+
+.login-button {
+    width: 100%;
+    height: 70px;
+
+    background-color: #202b45;
+    color: white;
+
+    border: none;
+    border-radius: 40px;
+
+    font-size: 25px;
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+}
+
+.login-button:hover {
+    background-color: #354564;
+}
+
+/* REGISTER */
+
+.register-section {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 19px;
+}
+
+.register-section a {
+    color: #202638;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* POLICY */
+
+.policy {
+    text-align: center;
+    margin-top: 42px;
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.policy a {
+    color: #202638;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 1000px) {
+
+    .form-panel {
+        padding: 35px 5%;
+    }
+
+    .login-form h2 {
+        font-size: 38px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+        margin-bottom: 35px;
+    }
+
+    .input-box input {
+        font-size: 17px;
+    }
+
+    .remember-forgot {
+        font-size: 16px;
+    }
+
+    .social-button {
+        font-size: 18px;
+    }
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 700px) {
+
+    .login-container {
+        flex-direction: column;
+    }
+
+    .background-image-panel {
+        width: 100%;
+        min-height: 230px;
+        height: 230px;
+        background-size: cover;
+
+        background-position: top;
+    }
+
+    .brand-content {
+        margin-top: 12px;
+    }
+
+    .brand-content h1 {
+        font-size: 65px;
+    }
+
+    .shoe-icon {
+        font-size: 20px;
+        margin-bottom: 5px;
+    }
+
+    .brand-slogan {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .brand-content p {
+        font-size: 13px;
+    }
+
+    .form-panel {
+        width: 100%;
+        min-height: auto;
+        padding: 45px 7%;
+    }
+
+    .login-form h2 {
+        font-size: 34px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+        margin-bottom: 35px;
+    }
+
+    .form-group label {
+        font-size: 17px;
+    }
+
+    .input-box {
+        height: 55px;
+        border-radius: 13px;
+    }
+
+    .input-box input {
+        font-size: 16px;
+    }
+
+    .remember-forgot {
+        font-size: 14px;
+        margin-top: 30px;
+        margin-bottom: 35px;
+    }
+
+    .remember input {
+        width: 21px;
+        height: 21px;
+    }
+
+    .login-button {
+        height: 58px;
+        font-size: 20px;
+    }
+
+    .social-buttons {
+        gap: 12px;
+    }
+
+    .social-button {
+        height: 58px;
+        font-size: 17px;
+        border-radius: 17px;
+        gap: 8px;
+    }
+
+    .register-section {
+        font-size: 15px;
+    }
+
+    .policy {
+        font-size: 13px;
+        margin-top: 30px;
+    }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .remember-forgot {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .social-button {
+        font-size: 15px;
+    }
+
+    .login-form h2 {
+        font-size: 29px;
+    }
+}
