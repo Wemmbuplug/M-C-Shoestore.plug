@@ -1,4 +1,4 @@
-<form action="Index.html">
+<form action="index.html">
   <input type="submit" value="Go to Another Page">
 </form>
 
