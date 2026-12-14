@@ -1,3 +1,6 @@
+<form action="Index.html">
+  <input type="submit" value="Go to Another Page">
+</form>
 
 const passwordInput = document.getElementById("password");
 const togglePassword = document.querySelector(".toggle-password");
