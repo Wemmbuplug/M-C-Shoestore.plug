@@ -221,6 +221,11 @@ input[type="password"]::-ms-clear {
     background-color: #354564;
 }
 
+.login-button-link {
+    text-decoration: none;
+    color: white;
+}
+
 /* REGISTER */
 
 .register-section {
