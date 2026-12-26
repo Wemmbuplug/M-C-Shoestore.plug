@@ -1,160 +1,101 @@
-<!DOCTYPE htmL>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="with=device-width, initial-scale1.0">
-    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <title>
-        M&C Contact Us Page
-    </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | M&amp;C Shoes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles/contact.css">
+</head>
+<body>
+    <header class="hero">
+        <p class="logo"><i class="fas fa-shoe-prints"></i> M&amp;C Shoes</p>
+        <h1>Step in. Talk to us.</h1>
+        <p>Questions about sizes, orders or returns? We're here to help.</p>
+        <span id="status" class="status">Store hours below</span>
+    </header>
 
-    <style>
-       * {
-        margin: 0px;
-        padding: 0px;
-        box-sizing: border-box;
-        font-family: sans-serif;
-       }
+    <main class="container">
+        <section class="card">
+            <h2>Send us a message</h2>
 
-       .contact {
-        min-width: 100hv ;
-        background-color: lightblue;
-        padding: 50px;
-        text-align: center;
-       }
-
-       .contaiiner {
-        max-width: 800px;
-        margin: 0 auto;
-       }
-
-       .contaiiner h2 {
-        font-size: 36px;
-        margin-bottom: 40px;
-        color: #333;
-       }
-
-       .contact-wrapper {
-        display: grid;
-        grid-template-columns: repeat(2,1fr);
-        grid-gap: 30px;
-       }
-
-       .contact-form {
-        text-align: left;
-       }
-
-       .contact-form h3 {
-        font-size: 24px;
-        margin-bottom: 20px;
-        color: #333;
-       }
-
-       .form-group {
-        margin-bottom: 20px;
-       }
-
-       input,textarea {
-        width: 100%;
-        padding: 12px;
-        border-radius: 8px;
-        border: none;
-        background-color: #f8f9fa;
-        color: #333;
-       }
-
-       input:focus
-       textarea:focus {
-        outline: none;
-        box-shadow: 0 0 8px #bbb;
-       }
-
-       button {
-        display: inline-block;
-        padding: 12px 24px;
-        background-color: rgb(16, 5, 114);
-        color: #fff;
-        border: none;
-        cursor: pointer;
-        transition: 0.3s ease;
-        border-radius: 20px;
-       }
-
-       button:hover {
-        background-color: #182b55;
-       }
-       
-       .contact-info {
-        text-align: left;
-       }
-        
-       .contact-info h3 {
-        font-size: 24px;
-        margin-bottom: 20px;
-        color: #333;
-       }
-
-       .contact-info p {
-        margin-bottom: 10px;
-        color: #555;
-       }
-
-       .contact-info i {
-        color: #182b55;
-        margin-right: 10px;
-       }
-
-       @media screen and {max-width: 768px) {
-        .contaiiner {
-            padding: 20px;
-        }
-
-         .contact-wrapper {
-        grid-template-columns: 1fr;
-       }
-       }
-        
-       
-
-
-    </style>
-
-    </head>
-    <body>
-<section class="contact">
-    <div class="container">
-        <h2>Contact Us</h2>
-        <div class="contact-wrapper">
-            <div class="contact-form">
-                <h3>Send Us a message</h3>
-                <form>
-
-                    <div class="form-group">
-                        <input type="text" name="name" placeholder="Your name">
-                    </div>
-
-
-                    <div class="form-group">
-                        <input type="email" name="email" placeholder="Your email">
-                    </div>
-                     
-                    <div class="form-group">
-                        <textarea name="Message" placeholder="Your message"></textarea>
-                    </div>
-                    <button type="submit">Send message</button>
-                </form>
+            <p class="label" id="topic-label">What can we help with?</p>
+            <div class="chips" role="group" aria-labelledby="topic-label">
+                <button type="button" class="chip active" aria-pressed="true" data-topic="Sizing">Sizing</button>
+                <button type="button" class="chip" aria-pressed="false" data-topic="Order">Order</button>
+                <button type="button" class="chip" aria-pressed="false" data-topic="Return">Return</button>
+                <button type="button" class="chip" aria-pressed="false" data-topic="Other">Other</button>
             </div>
 
-            <div class="contact-info">
-                <h3>Contact Information</h3>
-                <p><i class="fas fa-phone"></i>+27 00 000 00</p>
-                <p><i class="fas fa-envelope"></i>Infor@example.com</p>
-                <p><i class="fas fa-map-marker-alt"></i>123 Street,City Country</p>
-            </div>
+            <form id="contact-form" novalidate>
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" autocomplete="name" required>
+                    <small class="error"></small>
+                </div>
 
-        </div>
-    </div>
-</section>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" autocomplete="email" required>
+                    <small class="error"></small>
+                </div>
 
-    </body>
-    </html>
+                <div class="field" id="size-field">
+                    <label for="size">Shoe size (UK)</label>
+                    <select id="size">
+                        <option value="">Not sure</option>
+                    </select>
+                </div>
+
+                <div class="field" id="order-field" hidden>
+                    <label for="order">Order number</label>
+                    <input type="text" id="order">
+                </div>
+
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" maxlength="300" required></textarea>
+                    <small class="counter"><span id="count">0</span>/300</small>
+                    <small class="error"></small>
+                </div>
+
+                <button type="submit" class="btn">Send message <i class="fas fa-paper-plane"></i></button>
+                <p id="feedback" class="feedback" role="status"></p>
+            </form>
+        </section>
+
+        <aside>
+            <section class="card orange">
+                <h2>Visit or call</h2>
+                <p><i class="fas fa-phone"></i> <a href="tel:+270000000">+27 00 000 00</a></p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:info@example.com">info@example.com</a></p>
+                <p><i class="fas fa-location-dot"></i> 123 Street, City, Country</p>
+                <button type="button" id="copy" class="btn dark">Copy address</button>
+
+                <h3>Opening hours</h3>
+                <p>Mon to Fri: 09:00 to 17:00<br>Saturday: 09:00 to 13:00<br>Sunday: Closed</p>
+            </section>
+
+            <section class="card">
+                <h2>Quick answers</h2>
+                <details>
+                    <summary>How do I find my size?</summary>
+                    <p>Measure your foot from heel to longest toe, then ask us to match it to a size.</p>
+                </details>
+                <details>
+                    <summary>Can I return shoes?</summary>
+                    <p>Add your return policy here.</p>
+                </details>
+                <details>
+                    <summary>Do you deliver?</summary>
+                    <p>Add your delivery areas and fees here.</p>
+                </details>
+            </section>
+        </aside>
+    </main>
+
+    <footer>&copy; <span id="year"></span> M&amp;C Shoes</footer>
+
+    <script src="../scripts/contact.js"></script>
+</body>
+</html>
