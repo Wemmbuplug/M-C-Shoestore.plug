@@ -1,0 +1,106 @@
+[
+  {
+    "id": "men-trail-runner",
+    "name": "Trail Runner",
+    "who": "men",
+    "type": "Sneakers",
+    "price": 839,
+    "new": true
+  },
+  {
+    "id": "men-chelsea-boot",
+    "name": "Chelsea Boot",
+    "who": "men",
+    "type": "Boots",
+    "price": 899
+  },
+  {
+    "id": "women-block-heel",
+    "name": "Block Heel",
+    "who": "women",
+    "type": "Heels",
+    "price": 559
+  },
+  {
+    "id": "women-ankle-boot",
+    "name": "Ankle Boot",
+    "who": "women",
+    "type": "Boots",
+    "price": 979
+  },
+  {
+    "id": "kids-summer-sandal",
+    "name": "Summer Sandal",
+    "who": "kids",
+    "type": "Sandals",
+    "price": 199,
+    "new": true
+  },
+  {
+    "id": "kids-rain-boot",
+    "name": "Rain Boot",
+    "who": "kids",
+    "type": "Boots",
+    "price": 279,
+    "new": true
+  },
+  {
+    "id": "men-everyday-sneaker",
+    "name": "Everyday Sneaker",
+    "who": "men",
+    "type": "Sneakers",
+    "price": 899
+  },
+  {
+    "id": "men-slide-sandal",
+    "name": "Slide Sandal",
+    "who": "men",
+    "type": "Sandals",
+    "price": 349,
+    "new": true
+  },
+  {
+    "id": "women-city-sneaker",
+    "name": "City Sneaker",
+    "who": "women",
+    "type": "Sneakers",
+    "price": 949
+  },
+  {
+    "id": "women-strappy-sandal",
+    "name": "Strappy Sandal",
+    "who": "women",
+    "type": "Sandals",
+    "price": 599
+  },
+  {
+    "id": "kids-school-shoe",
+    "name": "School Shoe",
+    "who": "kids",
+    "type": "School",
+    "price": 499,
+    "new": true
+  },
+  {
+    "id": "kids-play-sneaker",
+    "name": "Play Sneaker",
+    "who": "kids",
+    "type": "Sneakers",
+    "price": 549,
+    "new": true
+  },
+  {
+    "id": "men-leather-oxford",
+    "name": "Leather Oxford",
+    "who": "men",
+    "type": "Formal",
+    "price": 1299
+  },
+  {
+    "id": "women-court-heel",
+    "name": "Court Heel",
+    "who": "women",
+    "type": "Heels",
+    "price": 899
+  }
+]

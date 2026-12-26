@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Delivery | Store Name</title>
+        <link rel="stylesheet" href="../styles/help.css">
+    </head>
+        <body>
+            <header>
+                <div class="bar"><a class="logo" href="../index.html">M&amp;C</a>
+                <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+                    <nav id="nav"><a href="size-guide.html">Size Guide</a><a href="delivery.html" aria-current=page>Delivery</a><a href="returns.html">Returns</a><a href="our-stores.html">Our Stores</a><a href="careers.html">Careers</a><a href="privacy.html">Privacy</a>
+                </nav>
+            </div>
+        </header>
+            <div class="hero">
+                <div class="wrap">
+                <h1>Delivery</h1>
+                <p>Getting your new pair to your door.</p>
+            </div>
+        </div>
+            <main>
+            <h2>Options</h2>
+                <div class="scroll">
+                    <table>
+                        <tr>
+                        <th>Method</th>
+                        <th>Estimated time</th>
+                        <th>Fee</th>
+                    </tr>
+                        <tr>
+                        <td>Standard (main centres)</td>
+                        <td><span class="ph">[2-4]</span> business days</td>
+                        <td><span class="ph">[R99]</span></td>
+                    </tr>
+                        <tr>
+                        <td>Standard (outlying areas)</td>
+                        <td><span class="ph">[4-7]</span> business days</td>
+                        <td><span class="ph">[R150]</span></td>
+                    </tr>
+                        <tr>
+                        <td>Collect in store</td>
+                        <td><span class="ph">[1-3]</span> business days</td>
+                        <td>Free</td>
+                    </tr>
+                </table>
+            </div>
+            <p>Free standard delivery on orders of <span class="ph">[R800]</span> or more.</p>
+                <div class="card">
+                <h3>Delivery fee calculator</h3>
+                <label for="total">Order total (R)</label>
+                <input id="total" type="number" min="0" inputmode="decimal">
+                <label for="method">Method</label>
+                    <select id="method">
+                    <option value="main">Standard, main centre</option>
+                    <option value="out">Standard, outlying area</option>
+                    <option value="collect">Collect in store</option>
+                </select>
+                <button class="btn" id="calc">Calculate</button>
+                <p class="result" id="out" aria-live="polite"></p>
+            </div>
+            <h2>Questions</h2>
+                <details>
+                <summary>How do I track my order?</summary>
+                <p>We send a tracking link by email or SMS once your parcel leaves us.</p>
+            </details>
+                <details>
+                <summary>What if nobody is home?</summary>
+                <p>The courier will try to contact you to arrange another attempt.</p>
+            </details>
+                <details>
+                <summary>My order is late or damaged</summary>
+                    <p>Contact us at <span class="ph">[email@yourstore.co.za]</span> or <span class="ph">[phone number]</span> with your order number.
+                </p>
+            </details>
+        </main>
+            <footer>
+                <p><a href="size-guide.html">Size Guide</a><a href="delivery.html">Delivery</a><a href="returns.html">Returns</a><a href="our-stores.html">Our Stores</a><a href="careers.html">Careers</a><a href="privacy.html">Privacy</a>
+            </p>
+            <p>&copy; <span id="year"></span> M&amp;C</p>
+        </footer>
+        <script src="../scripts/delivery.js"></script>
+        <script src="../scripts/country.js"></script>
+    </body>
+</html>

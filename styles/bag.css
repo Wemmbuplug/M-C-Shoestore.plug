@@ -1,0 +1,83 @@
+/* Bag page. Edit the colours here. */
+:root {
+    --ink: #101418;
+    --bg: #f7f7f5;
+    --accent: #b65c3a;
+    --line: #d9dce1;
+}
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 18px 24px;
+    background: var(--ink);
+}
+header a {
+    color: #fff;
+}
+header .logo {
+    margin-right: auto;
+    font-weight: bold;
+    text-decoration: none;
+}
+main {
+    max-width: 720px;
+    margin: auto;
+    padding: 24px 16px;
+}
+ul {
+    padding: 0;
+    list-style: none;
+}
+li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+}
+.info {
+    flex: 1;
+    min-width: 180px;
+}
+.info strong {
+    display: block;
+}
+button {
+    min-width: 36px;
+    padding: 8px 12px;
+    border: 1px solid var(--ink);
+    border-radius: 4px;
+    background: #fff;
+    color: var(--ink);
+    cursor: pointer;
+}
+#summary {
+    margin-top: 24px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid var(--line);
+}
+#total {
+    margin-top: 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+#order {
+    width: 100%;
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-size: 1rem;
+}
+[hidden] {
+    display: none !important;
+}

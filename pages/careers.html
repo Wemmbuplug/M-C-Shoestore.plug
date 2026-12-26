@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Careers | Store Name</title>
+        <link rel="stylesheet" href="../styles/help.css">
+    </head>
+        <body>
+            <header>
+                <div class="bar"><a class="logo" href="../index.html">M&amp;C</a>
+                <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+                    <nav id="nav"><a href="size-guide.html">Size Guide</a><a href="delivery.html">Delivery</a><a href="returns.html">Returns</a><a href="our-stores.html">Our Stores</a><a href="careers.html" aria-current=page>Careers</a><a href="privacy.html">Privacy</a>
+                </nav>
+            </div>
+        </header>
+            <div class="hero">
+                <div class="wrap">
+                <h1>Careers</h1>
+                <p>Love shoes and people? Join our team.</p>
+            </div>
+        </div>
+            <main>
+            <h2>Open roles</h2>
+                <div class="grid">
+                    <div class="card">
+                    <h3><span class="ph">[Sales Assistant]</span></h3>
+                    <p>Help customers find the right fit. Retail experience is a plus.</p>
+                    <button class="btn apply" data-role="Sales Assistant">Apply</button>
+                </div>
+                    <div class="card">
+                    <h3><span class="ph">[Store Manager]</span></h3>
+                    <p>Lead a team, manage stock and hit sales targets.</p>
+                    <button class="btn apply" data-role="Store Manager">Apply</button>
+                </div>
+                    <div class="card">
+                    <h3><span class="ph">[Online Order Packer]</span></h3>
+                    <p>Pick, pack and dispatch orders accurately.</p>
+                    <button class="btn apply" data-role="Online Order Packer">Apply</button>
+                </div>
+            </div>
+            <h2>Apply</h2>
+                <form class="card" id="form">
+                <label for="name">Full name</label>
+                <input id="name" required>
+                <label for="role">Role</label>
+                    <select id="role">
+                    <option>Sales Assistant</option>
+                    <option>Store Manager</option>
+                    <option>Online Order Packer</option>
+                </select>
+                <label for="msg">About you</label>
+                <textarea id="msg" rows="5" required></textarea>
+                <br>
+                <button class="btn">Open email to apply</button>
+                    <p class="muted">This opens your email app. Attach your CV before sending. We use your details only for recruitment, as set out in our <a href="privacy.html">Privacy Policy</a>.
+                </p>
+            </form>
+        </main>
+            <footer>
+                <p><a href="size-guide.html">Size Guide</a><a href="delivery.html">Delivery</a><a href="returns.html">Returns</a><a href="our-stores.html">Our Stores</a><a href="careers.html">Careers</a><a href="privacy.html">Privacy</a>
+            </p>
+            <p>&copy; <span id="year"></span> M&amp;C</p>
+        </footer>
+        <script src="../scripts/careers.js"></script>
+        <script src="../scripts/country.js"></script>
+    </body>
+</html>

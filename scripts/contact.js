@@ -50,25 +50,21 @@ required.forEach((input) => {
     });
 });
 
-// Opens the visitor's email app with the message filled in
-form.addEventListener("submit", (event) => {
+// Sends the message to the server
+form.addEventListener("submit", async (event) => {
     event.preventDefault();
-    const allValid = required.map(validate).every(Boolean);
-    if (!allValid) {
-        $("feedback").textContent = "";
+    if (!required.map(validate).every(Boolean)) {
         form.querySelector(".invalid input, .invalid textarea").focus();
         return;
     }
-
-    const lines = [`Name: ${$("name").value.trim()}`, `Email: ${$("email").value.trim()}`];
-    if (topic === "Sizing" && $("size").value) lines.push(`Shoe size (UK): ${$("size").value}`);
-    if (!$("order-field").hidden && $("order").value) lines.push(`Order number: ${$("order").value}`);
-    lines.push("", $("message").value.trim());
-
-    const subject = encodeURIComponent(`${topic} enquiry`);
-    const body = encodeURIComponent(lines.join("\n"));
-    window.location.href = `mailto:${SHOP_EMAIL}?subject=${subject}&body=${body}`;
-    $("feedback").textContent = "Your email app should open. Press send there to finish.";
+    const extra = [topic === "Sizing" && $("size").value && `Shoe size (UK): ${$("size").value}`,
+        !$("order-field").hidden && $("order").value && `Order number: ${$("order").value}`];
+    try {
+        await api("/api/contact", { name: $("name").value, email: $("email").value, topic,
+            message: [...extra, $("message").value].filter(Boolean).join("\n") });
+        form.reset();
+        $("feedback").textContent = "Message sent.";
+    } catch (e) { $("feedback").textContent = e.message; }
 });
 
 // Copy address

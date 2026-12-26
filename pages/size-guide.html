@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Size Guide | Store Name</title>
+        <link rel="stylesheet" href="../styles/help.css">
+    </head>
+        <body>
+            <header>
+                <div class="bar"><a class="logo" href="../index.html">M&amp;C</a>
+                <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+                    <nav id="nav"><a href="size-guide.html" aria-current=page>Size Guide</a><a href="delivery.html">Delivery</a><a href="returns.html">Returns</a><a href="our-stores.html">Our Stores</a><a href="careers.html">Careers</a><a href="privacy.html">Privacy</a>
+                </nav>
+            </div>
+        </header>
+            <div class="hero">
+                <div class="wrap">
+                <h1>Size Guide</h1>
+                <p>Measure your feet and find your fit.</p>
+            </div>
+        </div>
+            <main>
+            <h2>How to measure</h2>
+                <ol>
+                <li>Stand on a sheet of paper with your heel against a wall.</li>
+                <li>Mark the tip of your longest toe.</li>
+                <li>Measure from the wall to the mark, in centimetres.</li>
+                <li>Measure both feet and use the longer one. Late afternoon is best.</li>
+            </ol>
+                <div class="card">
+                <h3>Size finder</h3>
+                <label for="who">Who is it for?</label>
+                    <select id="who">
+                    <option value="adults">Adults</option>
+                    <option value="kids">Children</option>
+                </select>
+                <label for="len">Foot length (cm)</label>
+                <input id="len" type="number" step="0.1" min="10" max="35" inputmode="decimal">
+                <button class="btn" id="find">Find my size</button>
+                <p class="result" id="out" aria-live="polite"></p>
+            </div>
+            <h2>Adults</h2>
+                <div class="scroll">
+                    <table id="adults">
+                        <thead>
+                            <tr>
+                            <th>UK / SA</th>
+                            <th>EU</th>
+                            <th>US Men</th>
+                            <th>US Women</th>
+                            <th>Foot (cm)</th>
+                        </tr>
+                    </thead>
+                        <tbody>
+                            <tr>
+                            <td>3</td>
+                            <td>35.5</td>
+                            <td>4</td>
+                            <td>5</td>
+                            <td>22.0</td>
+                        </tr>
+                            <tr>
+                            <td>4</td>
+                            <td>37</td>
+                            <td>5</td>
+                            <td>6</td>
+                            <td>22.9</td>
+                        </tr>
+                            <tr>
+                            <td>5</td>
+                            <td>38</td>
+                            <td>6</td>
+                            <td>7</td>
+                            <td>23.7</td>
+                        </tr>
+                            <tr>
+                            <td>6</td>
+                            <td>39.5</td>
+                            <td>7</td>
+                            <td>8</td>
+                            <td>24.6</td>
+                        </tr>
+                            <tr>
+                            <td>7</td>
+                            <td>40.5</td>
+                            <td>8</td>
+                            <td>9</td>
+                            <td>25.4</td>
+                        </tr>
+                            <tr>
+                            <td>8</td>
+                            <td>42</td>
+                            <td>9</td>
+                            <td>10</td>
+                            <td>26.2</td>
+                        </tr>
+                            <tr>
+                            <td>9</td>
+                            <td>43</td>
+                            <td>10</td>
+                            <td>11</td>
+                            <td>27.1</td>
+                        </tr>
+                            <tr>
+                            <td>10</td>
+                            <td>44.5</td>
+                            <td>11</td>
+                            <td>12</td>
+                            <td>27.9</td>
+                        </tr>
+                            <tr>
+                            <td>11</td>
+                            <td>46</td>
+                            <td>12</td>
+                            <td>13</td>
+                            <td>28.8</td>
+                        </tr>
+                            <tr>
+                            <td>12</td>
+                            <td>47</td>
+                            <td>13</td>
+                            <td>14</td>
+                            <td>29.6</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h2>Children</h2>
+                <div class="scroll">
+                    <table id="kids">
+                        <thead>
+                            <tr>
+                            <th>UK / SA</th>
+                            <th>EU</th>
+                            <th>Foot (cm)</th>
+                        </tr>
+                    </thead>
+                        <tbody>
+                            <tr>
+                            <td>6</td>
+                            <td>23</td>
+                            <td>14.0</td>
+                        </tr>
+                            <tr>
+                            <td>7</td>
+                            <td>24</td>
+                            <td>14.8</td>
+                        </tr>
+                            <tr>
+                            <td>8</td>
+                            <td>25.5</td>
+                            <td>15.7</td>
+                        </tr>
+                            <tr>
+                            <td>9</td>
+                            <td>27</td>
+                            <td>16.5</td>
+                        </tr>
+                            <tr>
+                            <td>10</td>
+                            <td>28</td>
+                            <td>17.4</td>
+                        </tr>
+                            <tr>
+                            <td>11</td>
+                            <td>30</td>
+                            <td>18.2</td>
+                        </tr>
+                            <tr>
+                            <td>12</td>
+                            <td>31</td>
+                            <td>19.0</td>
+                        </tr>
+                            <tr>
+                            <td>13</td>
+                            <td>32</td>
+                            <td>19.9</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="muted">These sizes are approximate. Fit differs between brands and styles.</p>
+        </main>
+            <footer>
+                <p><a href="size-guide.html">Size Guide</a><a href="delivery.html">Delivery</a><a href="returns.html">Returns</a><a href="our-stores.html">Our Stores</a><a href="careers.html">Careers</a><a href="privacy.html">Privacy</a>
+            </p>
+            <p>&copy; <span id="year"></span> M&amp;C</p>
+        </footer>
+        <script src="../scripts/size-guide.js"></script>
+        <script src="../scripts/country.js"></script>
+    </body>
+</html>

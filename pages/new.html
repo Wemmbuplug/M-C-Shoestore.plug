@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>New Arrivals | Store Name</title>
+        <link rel="stylesheet" href="../styles/store.css">
+    </head>
+        <body>
+            <header>
+                <div class="bar"><a class="logo" href="../index.html">M&amp;C</a>
+                <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+                    <nav id="nav"><a href="new.html" aria-current=page>New</a><a href="men.html">Men</a><a href="women.html">Women</a><a href="kids.html">Kids</a><a href="sale.html">Sale</a><a href="size-guide.html">Size Guide</a><a href="delivery.html">Delivery</a><a href="returns.html">Returns</a><a href="our-stores.html">Our Stores</a><a href="careers.html">Careers</a><a href="privacy.html">Privacy</a><a href="bag.html">Bag</a>
+                </nav>
+            </div>
+        </header>
+            <div class="hero">
+                <div class="wrap">
+                <h1>New Arrivals</h1>
+                <p>Fresh styles, just landed.</p>
+            </div>
+        </div>
+            <main>
+                <div class="tools">
+                    <div>
+                    <label for="who">For</label>
+                        <select id="who">
+                        <option value="">Everyone</option>
+                        <option value="men">Men</option>
+                        <option value="women">Women</option>
+                        <option value="kids">Kids</option>
+                    </select>
+                </div>
+                    <div>
+                    <label for="type">Type</label>
+                        <select id="type">
+                        <option value="">All types</option>
+                        <option>Sandals</option>
+                        <option>School</option>
+                        <option>Sneakers</option>
+                    </select>
+                </div>
+                    <div>
+                    <label for="sort">Sort by</label>
+                        <select id="sort">
+                        <option value="feat">Featured</option>
+                        <option value="low">Price: low to high</option>
+                        <option value="high">Price: high to low</option>
+                    </select>
+                </div>
+            </div>
+            <p class="muted" id="count" aria-live="polite"></p>
+                <div class="grid" id="grid">
+                <article class="card prod" data-type="Sneakers" data-who="men" data-price="899" data-off="0" data-order="1" data-name="Everyday Sneaker">
+                        <div class="pic">
+                            <svg viewBox="0 0 200 140" role="img" aria-label="sneaker illustration">
+                            <path d="M25 95 L30 55 Q55 70 75 55 L110 80 Q150 85 172 100 L172 112 L25 112 Z" fill="#3c5a78"/>
+                            <path d="M25 118 H175" stroke="#1d1b19" stroke-width="3" opacity=".15"/>
+                        </svg>
+                    </div>
+                    <span class="tag">NEW</span>
+                    <h3><span class="ph">Everyday Sneaker</span></h3>
+                    <p class="price">R899</p>
+                    <label for="s1">Size</label>
+                        <select id="s1">
+                        <option value="">Choose size</option>
+                        <option>UK 6</option>
+                        <option>UK 7</option>
+                        <option>UK 8</option>
+                        <option>UK 9</option>
+                        <option>UK 10</option>
+                        <option>UK 11</option>
+                        <option>UK 12</option>
+                    </select>
+                    <div class="gap"></div>
+                    <button class="btn ask">Add to bag</button>
+                </article>
+                <article class="card prod" data-type="Sandals" data-who="men" data-price="349" data-off="0" data-order="5" data-name="Slide Sandal">
+                        <div class="pic">
+                            <svg viewBox="0 0 200 140" role="img" aria-label="sandal illustration">
+                            <path d="M25 100 Q100 92 175 100 L175 112 L25 112 Z M70 98 Q90 60 115 97 L105 98 Q90 75 80 98 Z" fill="#1d1b19"/>
+                            <path d="M25 118 H175" stroke="#1d1b19" stroke-width="3" opacity=".15"/>
+                        </svg>
+                    </div>
+                    <span class="tag">NEW</span>
+                    <h3><span class="ph">Slide Sandal</span></h3>
+                    <p class="price">R349</p>
+                    <label for="s5">Size</label>
+                        <select id="s5">
+                        <option value="">Choose size</option>
+                        <option>UK 6</option>
+                        <option>UK 7</option>
+                        <option>UK 8</option>
+                        <option>UK 9</option>
+                        <option>UK 10</option>
+                        <option>UK 11</option>
+                        <option>UK 12</option>
+                    </select>
+                    <div class="gap"></div>
+                    <button class="btn ask">Add to bag</button>
+                </article>
+                <article class="card prod" data-type="Sneakers" data-who="women" data-price="949" data-off="0" data-order="6" data-name="City Sneaker">
+                        <div class="pic">
+                            <svg viewBox="0 0 200 140" role="img" aria-label="sneaker illustration">
+                            <path d="M25 95 L30 55 Q55 70 75 55 L110 80 Q150 85 172 100 L172 112 L25 112 Z" fill="#b4461f"/>
+                            <path d="M25 118 H175" stroke="#1d1b19" stroke-width="3" opacity=".15"/>
+                        </svg>
+                    </div>
+                    <span class="tag">NEW</span>
+                    <h3><span class="ph">City Sneaker</span></h3>
+                    <p class="price">R949</p>
+                    <label for="s6">Size</label>
+                        <select id="s6">
+                        <option value="">Choose size</option>
+                        <option>UK 3</option>
+                        <option>UK 4</option>
+                        <option>UK 5</option>
+                        <option>UK 6</option>
+                        <option>UK 7</option>
+                        <option>UK 8</option>
+                        <option>UK 9</option>
+                    </select>
+                    <div class="gap"></div>
+                    <button class="btn ask">Add to bag</button>
+                </article>
+                <article class="card prod" data-type="Sandals" data-who="women" data-price="599" data-off="0" data-order="8" data-name="Strappy Sandal">
+                        <div class="pic">
+                            <svg viewBox="0 0 200 140" role="img" aria-label="sandal illustration">
+                            <path d="M25 100 Q100 92 175 100 L175 112 L25 112 Z M70 98 Q90 60 115 97 L105 98 Q90 75 80 98 Z" fill="#a47b52"/>
+                            <path d="M25 118 H175" stroke="#1d1b19" stroke-width="3" opacity=".15"/>
+                        </svg>
+                    </div>
+                    <span class="tag">NEW</span>
+                    <h3><span class="ph">Strappy Sandal</span></h3>
+                    <p class="price">R599</p>
+                    <label for="s8">Size</label>
+                        <select id="s8">
+                        <option value="">Choose size</option>
+                        <option>UK 3</option>
+                        <option>UK 4</option>
+                        <option>UK 5</option>
+                        <option>UK 6</option>
+                        <option>UK 7</option>
+                        <option>UK 8</option>
+                        <option>UK 9</option>
+                    </select>
+                    <div class="gap"></div>
+                    <button class="btn ask">Add to bag</button>
+                </article>
+                <article class="card prod" data-type="School" data-who="kids" data-price="499" data-off="0" data-order="11" data-name="School Shoe">
+                        <div class="pic">
+                            <svg viewBox="0 0 200 140" role="img" aria-label="formal illustration">
+                            <path d="M28 98 L32 65 Q55 78 75 65 Q105 85 160 92 Q178 96 175 112 L28 112 Z" fill="#1d1b19"/>
+                            <path d="M25 118 H175" stroke="#1d1b19" stroke-width="3" opacity=".15"/>
+                        </svg>
+                    </div>
+                    <span class="tag">NEW</span>
+                    <h3><span class="ph">School Shoe</span></h3>
+                    <p class="price">R499</p>
+                    <label for="s11">Size</label>
+                        <select id="s11">
+                        <option value="">Choose size</option>
+                        <option>UK 6</option>
+                        <option>UK 7</option>
+                        <option>UK 8</option>
+                        <option>UK 9</option>
+                        <option>UK 10</option>
+                        <option>UK 11</option>
+                        <option>UK 12</option>
+                        <option>UK 13</option>
+                    </select>
+                    <div class="gap"></div>
+                    <button class="btn ask">Add to bag</button>
+                </article>
+                <article class="card prod" data-type="Sneakers" data-who="kids" data-price="549" data-off="0" data-order="12" data-name="Play Sneaker">
+                        <div class="pic">
+                            <svg viewBox="0 0 200 140" role="img" aria-label="sneaker illustration">
+                            <path d="M25 95 L30 55 Q55 70 75 55 L110 80 Q150 85 172 100 L172 112 L25 112 Z" fill="#b4461f"/>
+                            <path d="M25 118 H175" stroke="#1d1b19" stroke-width="3" opacity=".15"/>
+                        </svg>
+                    </div>
+                    <span class="tag">NEW</span>
+                    <h3><span class="ph">Play Sneaker</span></h3>
+                    <p class="price">R549</p>
+                    <label for="s12">Size</label>
+                        <select id="s12">
+                        <option value="">Choose size</option>
+                        <option>UK 6</option>
+                        <option>UK 7</option>
+                        <option>UK 8</option>
+                        <option>UK 9</option>
+                        <option>UK 10</option>
+                        <option>UK 11</option>
+                        <option>UK 12</option>
+                        <option>UK 13</option>
+                    </select>
+                    <div class="gap"></div>
+                    <button class="btn ask">Add to bag</button>
+                </article>
+            </div>
+                <p class="muted" style="margin-top:18px">Not sure of your size? See the <a href="size-guide.html">Size Guide</a>.
+            </p>
+        </main>
+            <footer>
+                <p><a href="new.html">New</a><a href="men.html">Men</a><a href="women.html">Women</a><a href="kids.html">Kids</a><a href="sale.html">Sale</a><a href="size-guide.html">Size Guide</a><a href="delivery.html">Delivery</a><a href="returns.html">Returns</a><a href="our-stores.html">Our Stores</a><a href="careers.html">Careers</a><a href="privacy.html">Privacy</a>
+            </p>
+            <p>&copy; <span id="year"></span> M&amp;C</p>
+        </footer>
+        <script src="../scripts/store.js"></script>
+        <script src="../scripts/country.js"></script>
+    </body>
+</html>
